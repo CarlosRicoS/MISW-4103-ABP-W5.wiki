@@ -11,7 +11,7 @@
   * Encargado:
 ## 4. Seguimiento de un post
   * Descripción:
-  * Encargado:
+  * Encargado: @JackRakham
 ## 5. Registro de un miembro
   * Descripción:
   * Encargado: @CarlosRicoS
