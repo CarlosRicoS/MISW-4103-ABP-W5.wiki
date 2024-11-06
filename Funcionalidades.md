@@ -2,7 +2,7 @@
 
 ## 1. Crear una página
   * Descripción:
-  * Encargado: 
+  * Encargado: @anblackter
 ## 2. Editar una página
   * Descripción:
   * Encargado:
