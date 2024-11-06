@@ -2,11 +2,16 @@
 
 ## 1. Crear una página
   * Descripción:
+  * Encargado: 
 ## 2. Editar una página
   * Descripción:
+  * Encargado:
 ## 3. Crear un post
   * Descripción:
+  * Encargado:
 ## 4. Seguimiento de un post
   * Descripción:
+  * Encargado:
 ## 5. Registro de un miembro
   * Descripción:
+  * Encargado: @CarlosRicoS
