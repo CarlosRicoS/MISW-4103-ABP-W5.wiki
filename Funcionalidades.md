@@ -13,5 +13,5 @@
   * Descripción:
   * Encargado: @JackRakham
 ## 5. Registro de un miembro
-  * Descripción:
+  * Descripción: Permite registrar usuarios miembros del sitio, con capacidad de agregar contenidos nuevos.
   * Encargado: @CarlosRicoS
