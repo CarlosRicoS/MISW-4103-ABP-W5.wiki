@@ -18,7 +18,7 @@
 | EP-014 | Prueba acceso credenciales invalidas... | ... | Login |
 | EP-015 | Prueba acceso credenciales invalidas... | ... | Login |
 | EP-016 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-017 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-018 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-019 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-020 | Prueba acceso credenciales invalidas... | ... | Login |
+| EP-017 | Guardar miembro nuevo con formulario vacío | Al intentar crear un miembro nuevo y guardar el formulario vacío, el input de email debe mostrar un error de validación del campo que diga "Please enter an email."  | Registro de un miembro |
+| EP-018 | Guardar miembro nuevo con email inválido | Al intentar crear un miembro nuevo y guardar el formulario con un email no válido, el input de email debe mostrar un error de validación del campo que diga "Invalid Email." | Registro de un miembro |
+| EP-019 | Prueba acceso credenciales invalidas... | ... | Registro de un miembro |
+| EP-020 | Prueba acceso credenciales invalidas... | ... | Registro de un miembro |
