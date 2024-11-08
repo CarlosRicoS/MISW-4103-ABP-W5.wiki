@@ -8,7 +8,7 @@
   * Encargado:
 ## 3. Crear un post
   * Descripción:
-  * Encargado: @Sgomezp2345
+  * Encargado: @sgomezp2345
 ## 4. Seguimiento de un post
   * Descripción:
   * Encargado: @JackRakham
