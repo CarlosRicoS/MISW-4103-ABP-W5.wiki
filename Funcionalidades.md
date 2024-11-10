@@ -7,7 +7,7 @@
   * Descripción:
   * Encargado:
 ## 3. Crear un post
-  * Descripción:
+  * Descripción: Permite administrar la creación de posts, ya sea, creación desde 0, creación con plantilla, programar creaciones, visualizar los borradores de un post o eliminar un post creado.
   * Encargado: @sgomezp2345
 ## 4. Seguimiento de un post
   * Descripción:
