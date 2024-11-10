@@ -13,8 +13,8 @@
 | EP-009 | Crear un post en el mismo instante desde 0 | Al intentar crear un post, y ponerle un título y ponerle un subtítulo y dar click en publish y dar click en "continue, final review" y dar click en "publish post, right now" y dar click en la "x" de la ventana emergente, el post debe aparecer como publicado. | Crear un Post |
 | EP-010 | Crear un post  y programar fecha de lanzamiento | Al intentar crear un post, y ponerle un título y ponerle un subtítulo y dar click en publish y dar click en "Right now", y dar click en "schedule for later", y dar click en "continue, final review" y dar click en "publish post, on ...", y dar click en la "x" de la ventana emergente,  el post debe aparecer como publicado en un periodo de 10 min.| Crear un Post |
 | EP-011 | Guardar un post en la seccion de borradores y luego crearlo | Al intentar crear un post, y ponerle un título y ponerle un subtítulo y dar click en "< Posts", y darle click en Drafts, y darle click en el primer borrador que aparezca, y dar click en publish y dar click en "continue, final review" y dar click en "publish post, right now" y dar click en la "x" de la ventana emergente, el post debe aparecer como publicado.  | Crear un Post |
-| EP-012 | ...| ... | Crear un post |
-| EP-013 | Actualizar un post ya publicado | ... | Crear un Post |
+| EP-012 | Actualizar un post ya publicado | ... | Crear un post |
+| EP-013 | ... | ... | Crear un Post |
 | EP-014 | Prueba acceso credenciales invalidas... | ... | Login |
 | EP-015 | Prueba acceso credenciales invalidas... | ... | Login |
 | EP-016 | Prueba acceso credenciales invalidas... | ... | Login |
