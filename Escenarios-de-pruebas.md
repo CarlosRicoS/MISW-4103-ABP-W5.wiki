@@ -10,15 +10,16 @@
 | EP-006 | Prueba acceso credenciales invalidas... | ... | Login |
 | EP-007 | Prueba acceso credenciales invalidas... | ... | Login |
 | EP-008 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-009 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-010 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-011 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-012 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-013 | Prueba acceso credenciales invalidas... | ... | Login |
+| EP-009 | Crear un post en el mismo instante desde 0 | Al intentar crear un post, y ponerle un título y ponerle un subtítulo y dar click en publish, el post debe aparecer como publicado. | Crear un Post |
+| EP-010 | Crear un post  y programar fcha de lanzamiento | ... | Crear un Post |
+| EP-011 | Crear post con plantilla | ... | Crear un Post |
+| EP-012 | Guardar un post en la seccion de borradores y luego crearlo | ... | Crear un post |
+| EP-013 | Actualizar un post ya publicado | ... | Crear un Post |
 | EP-014 | Prueba acceso credenciales invalidas... | ... | Login |
 | EP-015 | Prueba acceso credenciales invalidas... | ... | Login |
 | EP-016 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-017 | Guardar miembro nuevo con formulario vacío | Al intentar crear un miembro nuevo y guardar el formulario vacío, el input de email debe mostrar un error de validación del campo que diga "Please enter an email."  | Registro de un miembro |
-| EP-018 | Guardar miembro nuevo con email inválido | Al intentar crear un miembro nuevo y guardar el formulario con un email no válido, el input de email debe mostrar un error de validación del campo que diga "Invalid Email." | Registro de un miembro |
-| EP-019 | Mostrar advertencia al intentar salir de formulario de creación de miembro | Al intentar salir del formulario de creación del miembro se debería mostrar un popup de advertencia | Registro de un miembro |
-| EP-020 | Guardar nuevo miembro exitoso | Al diligenciar el formulario con los campos requeridos debería permitir crear un nuevo miembro | Registro de un miembro |
+| EP-017 | Prueba acceso credenciales invalidas... | ... | Login |
+| EP-018 | Guardar miembro nuevo con formulario vacío | Al intentar crear un miembro nuevo y guardar el formulario vacío, el input de email debe mostrar un error de validación del campo que diga "Please enter an email."  | Registro de un miembro |
+| EP-019 | Guardar miembro nuevo con email inválido | Al intentar crear un miembro nuevo y guardar el formulario con un email no válido, el input de email debe mostrar un error de validación del campo que diga "Invalid Email." | Registro de un miembro |
+| EP-021 | Mostrar advertencia al intentar salir de formulario de creación de miembro | Al intentar salir del formulario de creación del miembro se debería mostrar un popup de advertencia | Registro de un miembro |
+| EP-022 | Guardar nuevo miembro exitoso | Al diligenciar el formulario con los campos requeridos debería permitir crear un nuevo miembro | Registro de un miembro |
