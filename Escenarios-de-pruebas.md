@@ -2,11 +2,11 @@
 
 | Id Escenario | Nombre | Descripción | Funcionalidad |
 | --- | --- | --- | --- |
-| EP-001 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-002 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-003 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-004 | Prueba acceso credenciales invalidas... | ... | Login |
-| EP-005 | Prueba acceso credenciales invalidas... | ... | Login |
+| EP-001 | Prueba acceso credenciales invalidas... | ... | Crear una página |
+| EP-002 | Prueba acceso credenciales invalidas... | ... | Crear una página |
+| EP-003 | Prueba acceso credenciales invalidas... | ... | Crear una página |
+| EP-004 | Prueba acceso credenciales invalidas... | ... | Editar una página |
+| EP-005 | Prueba acceso credenciales invalidas... | ... | Editar una página |
 | EP-006 | Prueba acceso credenciales invalidas... | ... | Login |
 | EP-007 | Prueba acceso credenciales invalidas... | ... | Login |
 | EP-008 | Prueba acceso credenciales invalidas... | ... | Login |
