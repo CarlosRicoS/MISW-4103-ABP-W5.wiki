@@ -10,6 +10,5 @@
 
 ### Entregables por semana
 
-- [Semana 5](Semana 5)
-
+- [Funcionalidades](https://github.com/CarlosRicoS/MISW-4103-ABP-W5/wiki/Funcionalidades)
 - 
