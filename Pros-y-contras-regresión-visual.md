@@ -2,12 +2,19 @@
 
 ## Pros
 
-- Permite realizar pruebas en plataforma móvil y plataforma web
-- Utiliza lenguaje Gherkin lo cual facilita la definición de escenarios con stakeholders
+- Resultados claros: Genera imágenes de diferencia (diff) con colores destacados para resaltar las variaciones entre las capturas comparadas.
+
+- Rendimiento óptimo: Gracias a su enfoque minimalista, realiza comparaciones de imágenes de manera rápida, lo que es ideal para proyectos con grandes volúmenes de capturas.
+
+- Precisión configurable: Permite ajustar la sensibilidad y tolerancia a diferencias, lo que ayuda a reducir los falsos positivos causados por pequeñas variaciones visuales (como anti-aliasing o sombras).
 
 ## Contras
 
-- Menor cantidad de integración y soporte de la comunidad
+- Funcionalidad limitada: A diferencia de herramientas completas como BackstopJS, Pixelmatch no incluye flujos automatizados de captura de pantallas ni generación de reportes. Es solo un motor de comparación.
+
+- Menor comunidad y soporte: Aunque es popular en proyectos personalizados, su ecosistema es más reducido en comparación con herramientas más completas, lo que puede limitar el acceso a ejemplos y soluciones para problemas complejos.
+
+- Sin interfaz gráfica: No ofrece una interfaz para explorar resultados, lo que puede dificultar la revisión de diferencias visuales si no se acompaña de una herramienta adicional para reportes.
 
 # Backstop
 
