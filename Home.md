@@ -20,7 +20,7 @@ Julian Ricardo Villate Torres | <j.villatet@uniandes.edu.co>
 - [Sistema de incidencias](https://github.com/CarlosRicoS/MISW-4103-ABP-W5/wiki/Funcionalidades)
 - [Video](https://github.com/CarlosRicoS/MISW-4103-ABP-W5/wiki/Funcionalidades)
 
-
+### Resumen
 
 Debido a las preocupaciones sobre los cambios de la versión RC, se instaló una versión anterior que sirvió como base (versión base) para garantizar la calidad de la aplicación a lo largo del tiempo mediante la ejecución de pruebas de regresión visual (VRT). Para este propósito, se realizaron las siguientes acciones:
 
