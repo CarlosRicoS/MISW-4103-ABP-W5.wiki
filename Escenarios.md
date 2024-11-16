@@ -1,0 +1,10 @@
+- EP-01 Crear una página nueva y publicarla de inmediato
+- EP-02 Crear una página nueva y guardarla como borrador
+- EP-04 Editar título y contenido de una página existente y publicarla
+- EP-05 Editar página publicada, cambiar a borrador y previsualizar 
+- ⁠EP-06 Crear un post en el mismo instante
+- ⁠EP-07 Crear un post y programar fecha de lanzamiento
+- ⁠EP-011 Ver todos los posts
+- ⁠EP-012 Ver posts para miembros
+- EP-017 Guardar miembro nuevo con formulario vacío.
+- EP-018 Guardar miembro nuevo con email inválido
