@@ -1,5 +1,3 @@
-# Semana 5
-
 ### Miembros
 
 * "Angel Yecid Henao Bedoya" <ay.henao@uniandes.edu.co>
