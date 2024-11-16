@@ -34,7 +34,7 @@ Se seleccionaron 10 escenarios representativos de distintas funcionalidades para
 
 Se construyeron scripts para las pruebas de regresión visual, capaces de analizar automáticamente los resultados de ejecución a partir de dos carpetas de capturas de pantalla. Los scripts generan un reporte HTML con los pasos ejecutados, las capturas de ambas versiones y las diferencias visuales identificadas.
 
-Se desarrollaron dos scripts, uno para Kraken y otro para la herramienta de elección, utilizando dos herramientas de comparación de imágenes: ResembleJS y BackstopJS. Cada herramienta fue asignada a una solución específica (por ejemplo, ResembleJS para Kraken y BackstopJS para la herramienta adicional).
+Se desarrollaron dos scripts, uno para Kraken y otro para la herramienta de elección, utilizando dos herramientas de comparación de imágenes: Pixelmatch y BackstopJS. Cada herramienta fue asignada a una solución específica (Backstop para Kraken y Pixelmatch para la Playwright).
 
 Las diferencias visuales identificadas se registraron en el sistema de incidencias, generando un reporte por cada discrepancia encontrada.
 
