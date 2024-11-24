@@ -3,6 +3,7 @@
 
 Para la generación de escenarios decidimos usar playwright con mockaroo y faker. Para mockaroo creamos una conexión a la API que nos permite obtener los datos para las pruebas en tiempo de ejecución. 
 
+### Mockaroo
 
 ![image](https://github.com/user-attachments/assets/c3ef3fa2-26c3-4dcf-ade1-9e72cf7b768d)
 
@@ -13,7 +14,24 @@ _Conexión a mockaroo_
 
 _APIs_
 
-Esta conexión se maneja desde una clase abstracta que nos permite manejar como las pruebas obtienen los datos, esta clase se llama data-generator-abstract. Esta implementación se hace por dtos que retornan los campos que se van pidiendo en tiempo de ejecución.
+### Priori
+
+Los datos a priori se almacenan en un JSON en el que se encuentra un esquema de datos que incluye todas las entidades, para hacer consultas en este json tambien se hizo implementación 
+
+
+![image](https://github.com/user-attachments/assets/009a4e76-78cd-48e8-8833-f85bae01e540)
+
+
+### Random
+
+Para la generación de datos aleatorios de utiliza faker, se crea una clase Data generator que retorna el objeto faker
+
+![image](https://github.com/user-attachments/assets/fbed6423-fb44-4d63-ad7b-49df4d4b2f96)
+
+
+## Data generator
+
+Esta conexión a los datos se maneja desde una clase abstracta que nos permite manejar como las pruebas obtienen los datos, esta clase se llama data-generator-abstract. Esta implementación se hace por dtos que retornan los campos que se van pidiendo en tiempo de ejecución.
 
 ![image](https://github.com/user-attachments/assets/4dd0b3d6-ec24-4af8-87ab-080d94f4dd0f)
 
