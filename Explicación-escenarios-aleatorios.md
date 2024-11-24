@@ -67,3 +67,5 @@ Ahora, para los escenarios se van obteniendo datos del datapool según el índic
 Los comandos los cuales se encuentran en el package.json ejecutan las pruebas en la carpeta seleccionada(playwright-tests\data-generation\data-generation.spec.js) y definen la variable de entorno que dicta como van a generar los datos los data generators
 
 ![image](https://github.com/user-attachments/assets/d1ab130b-0d04-4b65-8496-427108f86fa6)
+
+_package.json_
