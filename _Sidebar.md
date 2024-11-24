@@ -15,7 +15,7 @@
 * [Home](https://github.com/CarlosRicoS/MISW-4103-ABP-W5/wiki)
 
 ## Entregables
-* [Descripción de generación de 12 escenarios](https://github.com/CarlosRicoS/MISW-4103-ABP-W5/wiki/Funcionalidades)
+* [Descripción de generación de 120 escenarios]()
 * [Sistema de incidencias](https://github.com/CarlosRicoS/MISW-4103-ABP/issues)
 
 
