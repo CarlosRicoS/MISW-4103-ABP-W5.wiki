@@ -39,7 +39,8 @@ Esta conexión a los datos se maneja desde una clase abstracta que nos permite m
 
 _data-models\data-generator.abstract.js_
 
-En esa clase se hace el manejo de los datos de acuerdo al tipo de pruebas que se estan ejecutando. Por cada entidad se creó una instancia de esta clase:
+En esa clase se hace el manejo de los datos de acuerdo al tipo de pruebas que se estan ejecutando. Por cada entidad se implementó un data generator:
+
 ![image](https://github.com/user-attachments/assets/22d7f01b-65a6-4d2c-8e41-3c55dcce1c98)
 
 _data-models\data-generator.abstract.js_
