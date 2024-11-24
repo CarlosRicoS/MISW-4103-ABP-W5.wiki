@@ -21,7 +21,7 @@ Julian Ricardo Villate Torres | <j.villatet@uniandes.edu.co>
 - [Sistema de incidencias](https://github.com/CarlosRicoS/MISW-4103-ABP/issues)
 - [Video semana 6](https://github.com/CarlosRicoS/MISW-4103-ABP-W5/wiki/Funcionalidades)
 
-- [Descripción de generación de datos semana 7]()
+- [Descripción de generación de 120 escenarios semana 7]()
 
 ### Resumen
 
