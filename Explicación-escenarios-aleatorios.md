@@ -1,9 +1,11 @@
 
 # Código
 
-Para la generación de escenarios decidimos usar playwright con mockaroo y faker. Para mockaroo creamos una conexión a la API que nos permite obtener los datos para las pruebas en tiempo de ejecución. 
+Para la generación de escenarios decidimos usar playwright con mockaroo y faker. Para mockaroo creamos una conexión a la API que nos permite obtener los datos para cada escenario. 
 
-### Mockaroo
+### Pool de datos pseudoaleatorio - Mockaroo
+
+Para la generación de datos pseudoaleatorios decidimos usar Mockaroo ya que este nos permite generar datos pseudoaleatorios que se ajustan a un esquema predefinido.
 
 ![image](https://github.com/user-attachments/assets/c3ef3fa2-26c3-4dcf-ade1-9e72cf7b768d)
 
@@ -14,17 +16,20 @@ _Conexión a mockaroo_
 
 _APIs_
 
-### Priori
-
-Los datos a priori se almacenan en un JSON en el que se encuentra un esquema de datos que incluye todas las entidades, para hacer consultas en este json tambien se hizo implementación 
+### Pool de datos a priori
+Los datos a priori se almacenan en un JSON en el que se encuentra un esquema de datos que incluye todas las entidades, estos datos se generaron definiendo su estructura para cada escenario
 
 
 ![image](https://github.com/user-attachments/assets/009a4e76-78cd-48e8-8833-f85bae01e540)
 
+![image](https://github.com/user-attachments/assets/ea98587d-cc1a-47a0-a002-59e00202f3e5)
 
-### Random
+_data-models\priori-db.json_
 
-Para la generación de datos aleatorios de utiliza faker, se crea una clase Data generator que retorna el objeto faker
+
+### Escenario aleatorio - Random
+
+Para la generación de datos aleatorios se utiliza faker, se crea una clase Data generator que retorna el objeto faker y con este se generan los datos dinámicamente en cada escenario en tiempo de ejecución.
 
 ![image](https://github.com/user-attachments/assets/fbed6423-fb44-4d63-ad7b-49df4d4b2f96)
 
